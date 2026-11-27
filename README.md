@@ -19,21 +19,6 @@
 
 </div>
 
----
-
-## 👨‍💻 About me
-
-I'm a Test Engineer with 5 years of experience in the automotive industry, specializing in camera systems, test automation and HIL environments.
-
-I'm passionate about programming, Linux and exploring new technologies. Outside of work, I develop my own applications and experiment with different areas of software development.
-
-- 🔭 Currently working on **Mind Garden**
-- 🌱 Exploring **Linux, virtualization and emulation**
-- 💻 Passionate about **automation and application development**
-- 🎮 Interested in gaming, anime and retro console emulation
-- 🇯🇵 Learning Japanese
-
----
 
 ## 🛠️ Tech Stack
 
@@ -81,42 +66,6 @@ Built with Flutter and a passion for creating meaningful digital experiences.
 
 </div>
 
----
-
-
-
----
-
-## ⚡ Beyond the code
-
-- 🎮 Gaming and retro console emulation
-- 🌸 Japanese culture and anime
-- 🏔️ Travelling and exploring new places
-- 💡 Always looking for something new to learn
-
----
-
-## 🤝 Let's connect
-
-<div align="center">
-
-<a href="https://github.com/FrankiPLCZ">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<!-- Add your LinkedIn profile link here -->
-
-</div>
-
----
-
-<div align="center">
-
-<i>Always curious. Always learning. Always building.</i>
-
-🌸
-
-</div>
 
 
 
