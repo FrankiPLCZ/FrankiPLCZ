@@ -1,63 +1,122 @@
-<h1 align="center" style="font-size:10vw">
-   Hi there I'm Peter 👋<img width="50px" src="https://upload.wikimedia.org/wikipedia/en/thumb/1/12/Flag_of_Poland.svg/1200px-Flag_of_Poland.svg.png" /><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/2560px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png" />
-</h1>
-  
-<table> 
-   <tr>
-   <td>
-      :blue_book: I'm the most experience in
-   </td>
-   <td>
-      <img align="left" alt="Kotlin" width="38px" src="https://upload.wikimedia.org/wikipedia/commons/7/74/Kotlin_Icon.png" />
-      <img align="left" alt="JS" width="38px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/480px-   Unofficial_JavaScript_logo_2.svg.png" />
-      <img align="left" alt="Java" width="38px" src="https://logoeps.com/wp-content/uploads/2011/06/java-logo-vector.png" />
-      <img align="left" alt="MySQL" width="38px" src="https://brandslogos.com/wp-content/uploads/images/large/mysql-logo-1.png" />
-      <img align="left" alt="C#" width="38px" src="https://seeklogo.com/images/C/c-sharp-c-logo-02F17714BA-seeklogo.com.png" />
-      <img align="left" alt="Unity" width="38px" src="https://brandslogos.com/wp-content/uploads/images/large/unity-logo.png" />
-      <img align="left" alt="AndroidStudio" width="38px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Android_Studio_Icon_%282014-2019%29.svg/1200px-Android_Studio_Icon_%282014-2019%29.svg.png" />
-      <img align="left" alt="VisualStudioCode" width="38px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/1024px-Visual_Studio_Code_1.35_icon.svg.png" />
-      <img align="left" alt="Github" width="38px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/2048px-Octicons-mark-github.svg.png" />
-      <img align="left" alt="VisualStudio" width="38px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Visual_Studio_Icon_2019.svg/1200px-Visual_Studio_Icon_2019.svg.png" />
-   </td>
-   <tr>
-   <td>
-            🔭 I’m currently working on 
-   </td>
-   <td>
-           :iphone: App for Android :iphone:
-   </td>
-   <tr>
-   <td>
-            👯 I’m looking to collaborate on
-   </td>
-   <td>
-           I would love to have someone do animations for my app :heartpulse: 
-   </td>
-   <tr>
-   <td>
-           ⚡ Fun fact #1
-   </td>
-   <td>
-            Tenth of profit from workes found here shall be given to Potocki 
-   </td>
-   <tr>
-   <td>
-           ⚡ Fun fact #2
-   </td>
-   <td>
-          Looking for employment :eyes:  
-   </td>
-   <tr>
-   <td>
-     :headphones: Right now Vibing to :headphones:
-   </td>
-   <td>
-    
-   &nbsp; <br>   <p align="center"> [![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=11125642620&cover_image=true&theme=spotify-embed)](https://open.spotify.com/user/11125642620)</p>
 
-   </td>
-   </table>
+<div align="center">
 
+<img src="./assets/banner.png" width="100%" alt="Profile banner"/>
+
+# Hi there, I'm Peter 👋
+
+### Test Automation Engineer · App Developer · Tech Enthusiast
+
+![Profile views](https://komarev.com/ghpvc/?username=FrankiPLCZ&color=blueviolet&style=flat-square)
+
+## 🎧 Currently listening to
+
+<div align="center">
+
+[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=11125642620&cover_image=true&theme=spotify-embed)](https://open.spotify.com/user/11125642620)
+
+</div>
+
+</div>
+
+---
+
+## 👨‍💻 About me
+
+I'm a Test Engineer with 5 years of experience in the automotive industry, specializing in camera systems, test automation and HIL environments.
+
+I'm passionate about programming, Linux and exploring new technologies. Outside of work, I develop my own applications and experiment with different areas of software development.
+
+- 🔭 Currently working on **Mind Garden**
+- 🌱 Exploring **Linux, virtualization and emulation**
+- 💻 Passionate about **automation and application development**
+- 🎮 Interested in gaming, anime and retro console emulation
+- 🇯🇵 Learning Japanese
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Programming Languages**
+
+<img src="https://skillicons.dev/icons?i=python,dart,kotlin,java,cs,js&theme=dark" />
+
+**Frameworks & Databases**
+
+<img src="https://skillicons.dev/icons?i=flutter,androidstudio,unity,mysql&theme=dark" />
+
+**Tools & Environments**
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,git,github,vscode,visualstudio&theme=dark" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+### 🌿 Mind Garden
+
+A mobile application designed to support meditation, mindfulness and mental well-being.
+
+Built with Flutter and a passion for creating meaningful digital experiences.
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=FrankiPLCZ&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FrankiPLCZ&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=FrankiPLCZ&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+---
+
+
+
+---
+
+## ⚡ Beyond the code
+
+- 🎮 Gaming and retro console emulation
+- 🌸 Japanese culture and anime
+- 🏔️ Travelling and exploring new places
+- 💡 Always looking for something new to learn
+
+---
+
+## 🤝 Let's connect
+
+<div align="center">
+
+<a href="https://github.com/FrankiPLCZ">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<!-- Add your LinkedIn profile link here -->
+
+</div>
+
+---
+
+<div align="center">
+
+<i>Always curious. Always learning. Always building.</i>
+
+🌸
+
+</div>
 
 
 
